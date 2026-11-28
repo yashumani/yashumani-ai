@@ -30,6 +30,10 @@ Each post shares some of the idea; the wiki shares the rest.
 - [Ep. 1 — Claude Code: 20 commands in 60 seconds](quick-fire-01-claude-code/README.md) — twenty commands in four beats, every one from Claude Code's own docs.
 - [Ep. 2 — Codex: 20 commands in 60 seconds](quick-fire-02-codex/README.md) — twenty commands in four beats, every one verified against the shipped CLI itself.
 
+## Weekly Open-Source Roundup
+
+- [2026-11-29 — the week's top 5 open-source AI projects](weekly-oss-roundup-2026-11-29/README.md) — diagram-design, Firecrawl, MiniMind, OCRia-nano-1 and last30days-skill: what each one teaches, the traction evidence, and the check to run before you trust it.
+
 ## Principles
 
 - Governed AI, decoded — with evidence.
