@@ -24,6 +24,7 @@ Each post shares some of the idea; the wiki shares the rest.
 - [OpenClaw: the agent runtime that lives in your chat apps](openclaw-agent/README.md) — a persistent runtime on your own machine, talked to through WhatsApp, Telegram, Slack or Discord: the 4-layer Gateway architecture, the agent loop, and the safety checklist for skills and ClawHub.
 - [The Gemini agent: an agent with an identity, a budget, and a boss's inbox](gemini-agent/README.md) — what Google announced at Gemini at Work: coworker agents with their own Workspace accounts, per-project spending caps that pause them, and the four security questions as a deploy checklist.
 - [Hermes Agent: the agent that rewrites its own skills](hermes-agent/README.md) — the learning loop (experience → skill → memory → better next run), the independent audit findings on v0.8.0, and the checklist for trusting an agent that rewrites itself.
+- [Prefrontal: the System 2 context layer](prefrontal-system-2/README.md) — Yashu's own build, decoded: the agent thinks fast, Prefrontal decides what it is allowed to know — six layers, the ten-step walkthrough from untrusted proposal to governed release, and the honest scope of the pilot.
 
 ## Quick-fire series
 
