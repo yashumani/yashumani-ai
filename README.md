@@ -25,6 +25,7 @@ Each post shares some of the idea; the wiki shares the rest.
 - [The Gemini agent: an agent with an identity, a budget, and a boss's inbox](gemini-agent/README.md) — what Google announced at Gemini at Work: coworker agents with their own Workspace accounts, per-project spending caps that pause them, and the four security questions as a deploy checklist.
 - [Hermes Agent: the agent that rewrites its own skills](hermes-agent/README.md) — the learning loop (experience → skill → memory → better next run), the independent audit findings on v0.8.0, and the checklist for trusting an agent that rewrites itself.
 - [Prefrontal: the System 2 context layer](prefrontal-system-2/README.md) — Yashu's own build, decoded: the agent thinks fast, Prefrontal decides what it is allowed to know — six layers, the ten-step walkthrough from untrusted proposal to governed release, and the honest scope of the pilot.
+- [MCP vs API: the difference, decoded](mcp-vs-api/README.md) — an API is built for developers, one custom integration per service, calls decided in code; MCP is built for models, one protocol for any server, tools discovered at runtime — and MCP servers are usually built on top of APIs, so nothing was replaced.
 
 ## Quick-fire series
 
